@@ -1,10 +1,10 @@
 # 22-09-2020
-Vi mødtes klokken 10:30. 
-Vi påbegyndte en åben dialog omkring projektet og hvilket verdensmål vi ville arbejde med.
-Blev enige om mål nr. 10: mindre ulighed, og et spil hvori at man vælger et land at blive “født”, og så har man nogle valg alt efter hvor man vælger at blive “født”, så hvis man fx vælger at blive født i Danmark, så har du bedre chancer for at have et “godt” liv og dø af alderdom, end hvis man fx vælger at blive født i Sudan. 
-Vi blev i fællesskab enige om en samarbejdsaftale og udarbejdede idéer til en gruppekontrakt sammen.. 
+Vi mødtes klokken 10:30.  <br>
+Vi påbegyndte en åben dialog omkring projektet og hvilket verdensmål vi ville arbejde med. <br>
+Blev enige om mål nr. 10: mindre ulighed, og et spil hvori at man vælger et land at blive “født”, og så har man nogle valg alt efter hvor man vælger at blive “født”, så hvis man fx vælger at blive født i Danmark, så har du bedre chancer for at have et “godt” liv og dø af alderdom, end hvis man fx vælger at blive født i Sudan.  <br>
+Vi blev i fællesskab enige om en samarbejdsaftale og udarbejdede idéer til en gruppekontrakt sammen..  <br>
 
 
-Vi mødtes til vejledningsmøde klokken 19:15.
-Vi modtog vejledning omkring projekt, blandt andet fik vi snakket om gruppekontrakt, vejlederkontrakt og generelt omkring projektskrivning.
+Vi mødtes til vejledningsmøde klokken 19:15. <br>
+Vi modtog vejledning omkring projekt, blandt andet fik vi snakket om gruppekontrakt, vejlederkontrakt og generelt omkring projektskrivning. <br>
 
