@@ -8,3 +8,8 @@ Vi blev i fællesskab enige om en samarbejdsaftale og udarbejdede idéer til en 
 Vi mødtes til vejledningsmøde klokken 19:15. <br>
 Vi modtog vejledning omkring projekt, blandt andet fik vi snakket om gruppekontrakt, vejlederkontrakt og generelt omkring projektskrivning. <br>
 
+# 24-09-2020
+Vi mødtes på Discord omkring klokken 10:15. <br>
+Vi færdiggjorde vores gruppe- og vejleder-kontrakt så de er klar til indsendelse til vores vejleder. <br>
+Vi fik opsat vores Github Repository, hvor vi har fået tilføjet de fleste gruppemedlemmer Oskar mangler. <br>
+Oskar dukkede **ikke** op til mødet. <br>
