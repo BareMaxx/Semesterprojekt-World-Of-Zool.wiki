@@ -31,7 +31,7 @@ Hvilke delmål virker relevante for vores projekt? - vi har fundet at delmål 10
 
 Klokken 11:42-12:30 frokostpause
 
-## Plakat:
+### Plakat:
 Vi har lavet et groft udkast til en plakat, men mangler vejledning på bestemte dele af projektet, derfor afslutter vi først plakaten efter vejledning.
 
 
