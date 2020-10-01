@@ -14,7 +14,7 @@ Vi færdiggjorde vores gruppe- og vejleder-kontrakt så de er klar til indsendel
 Vi fik opsat vores Github Repository, hvor vi har fået tilføjet de fleste gruppemedlemmer Oskar mangler. <br>
 Oskar dukkede **ikke** op til mødet. <br>
 
-# 01-10-2020
+# 29-09-2020
 Alle gruppens medlemmer er dukket op indenfor det aftalte tidsrum. 
 
 ###  Dagsorden:
