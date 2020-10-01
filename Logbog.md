@@ -41,3 +41,33 @@ Samtale om dagsorden, og hvilken dagsorden vi kan sende til Rune.
 Igangsættende problem: Ikke nok viden omkring ulighed
 
 (Poster skal sendes til Rune, senest 12:00 tirsdag d. 6)
+
+# 01-10-2020
+### Fremmøde
+Alle mødte op til det givne tidspunkt undtagen Albert.
+*Albert dukkede op ca 10:30 - 10:35, undskyldningen er godtaget af gruppensmedlemmer.
+
+### Sted
+Vi mødtes på Discord.
+
+### Dagsorden
+Lave det sidste på vores problemanalyse / projektgrundlag så vi er klar til poster på tirsdag. Måske endda lave posteren færdig.
+Problemtræ.
+
+Vi valgte objektorienteret analysemodel da det er den måde vi har/skal analysere vores kildekode World Of Zool, hvor  vi blandt andet kan lave et UML diagram over koden osv. Herefter kan vi også bruge den objektorienterede metode som en implementerings metode, da vi skal bruge UML diagrammet osv til at implementere ny kode ind i spillet.
+Analyse metode: Objekt-orienteret analyse.
+Implementeringsmetoden: Objekt-orienteret implementering.
+
+
+Mindre pause fra 10:56 - 11:05
+
+Tidsplan: Vi laver en beskrivelse af hvordan vi har tænkt os at lave en tidsplan. Dette giver et udkast til en meget simpel tidsplan, som er med til at hjælpe os en smule på vej med at holde øje 
+Snak om hvor mange sider rapporten skal være på, da vi ikke kan finde frem til det nogen steder. Eventuelt spørg Rune.
+
+### Problemtræ
+Vi snakker om problemet, årsagerne og konsekvenserne.
+Blandt andet mediedækning er en årsag til problemet, vi snakkede her om at vi har oplevet at der har været en del mere mediedækning for klima kampen end for uligheden, dog her i 2020 efter George Floyd, er der kommet mere medie dækning.
+Vi vælger at holde problemtræet forholdsvist “simpelt” da vi ikke gider at skrive meget, bare for at skrive meget. Her vælger vi at holde det til noget som giver mening for alle parter.
+
+Møde slutter 11:30, hvor vi er blevet enige om at resten af posteren laves tirsdag d. 06-10-2020, samt gennemgang af World Of Zool.
+
