@@ -13,3 +13,31 @@ Vi mødtes på Discord omkring klokken 10:15. <br>
 Vi færdiggjorde vores gruppe- og vejleder-kontrakt så de er klar til indsendelse til vores vejleder. <br>
 Vi fik opsat vores Github Repository, hvor vi har fået tilføjet de fleste gruppemedlemmer Oskar mangler. <br>
 Oskar dukkede **ikke** op til mødet. <br>
+
+# 01-10-2020
+Alle gruppens medlemmer er dukket op indenfor det aftalte tidsrum. 
+
+## Dagsorden:
+Problemanalyse/problemformulering 
+Vejledersamtale
+Plakat
+
+Vi blev i gruppen enige om at læse op på verdensmål 10 og delmålene for at blive mere vidende på emnet.
+
+## Problemanalyse/problemformulering:
+Hvordan kan vi formulere verdensmål 10 som en problematik? - specificere delmål og problematikker i forhold til de delmål, i forhold til vores idé.
+Hvilke delmål virker relevante for vores projekt? - vi har fundet at delmål 10.2 og 10.3 virker godt for vores projekt. 
+
+
+Klokken 11:42-12:30 frokostpause
+
+## Plakat:
+Vi har lavet et groft udkast til en plakat, men mangler vejledning på bestemte dele af projektet, derfor afslutter vi først plakaten efter vejledning.
+
+
+## Vejledningssamtale:
+
+Samtale om dagsorden, og hvilken dagsorden vi kan sende til Rune. 
+Igangsættende problem: Ikke nok viden omkring ulighed
+
+(Poster skal sendes til Rune, senest 12:00 tirsdag d. 6)
