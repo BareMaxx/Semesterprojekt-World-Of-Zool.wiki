@@ -71,3 +71,35 @@ Vi vælger at holde problemtræet forholdsvist “simpelt” da vi ikke gider at
 
 Møde slutter 11:30, hvor vi er blevet enige om at resten af posteren laves tirsdag d. 06-10-2020, samt gennemgang af World Of Zool.
 
+# 06-10-2020
+### Fremmøde
+Alle mødte ~10:00 på nær Nicolas, som kom 10:20.
+
+### Dagsorden
+* Lave poster færdig
+* Aflevere poster
+* (Lave et udkast til rapporten)
+* Gennemgå World of Zuul frameworket
+* Skrive afgrænsning til rapport/poster
+
+
+### Færdiggjorte arbejdsopgaver
+Vi har skrevet et udkast til en projektrapport.
+
+
+Vores afgrænsning består af vores problemtræ. Ideen vi går med er at vores problemtræ er en afgrænsning af et større problemtræ som tager udgangspunkt i FN’s verdensmål 10.
+
+Posteren blev afleveret til Rune.
+
+### Feedback for posteren.
+* Mindre UML
+* Ret Problemfomulering til det, der står i rapporten
+* Ret metode til det, der står i rapporten
+* Problemtræ(pile, mening)
+* Afgrænsning (Problemanalyse/afgrænsning)
+* Design(layout)
+* Introduktion
+
+### Noter til næste møde
+Vi mødes kl 9 på Discord på torsag d. 8/10
+Dagsorden: Fiks poster til aflevering.
