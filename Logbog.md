@@ -103,3 +103,29 @@ Posteren blev afleveret til Rune.
 ### Noter til næste møde
 Vi mødes kl 9 på Discord på torsag d. 8/10
 Dagsorden: Fiks poster til aflevering.
+
+# 08-10-2020
+### Fremmøde
+Alle mødte ~9:00
+Oskar mødte op klokken 9:47.
+Nicholas dukkede ikke op.
+Oskar og Nicholas gi’r sodavaaaaaaaaaaand wuuuuuuuuuuh!!!!!!!! (eller bajer :O)
+
+### Dagsorden
+* Benyt feedback til at rette poster
+* Aflevere poster
+
+### Færdiggjorte arbejdsopgaver
+* Mindre UML
+* Ret Problemfomulering til det, der står i rapporten
+* Ret metode til det, der står i rapporten
+* Problemtræ(pile, mening)
+* Afgrænsning (Problemanalyse/afgrænsning)
+* Design(layout)
+* Introduktion
+
+### Andet
+Vi vælger at smide et ekstra punkt på vores problemtræ imellem konsekvenser og mere ulighed, da vi følte at der var brug for noget imellem til at sige at der kom mere ulighed.
+
+Opgavens primære fokus er mangel på viden om ulighed. Herunder ulighed mellem muligheder grundet køn, handicap, race, etnicitet, oprindelse, religion eller økonomisk eller anden status.
+
