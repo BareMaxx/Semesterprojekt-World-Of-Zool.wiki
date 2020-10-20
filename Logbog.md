@@ -129,3 +129,50 @@ Vi vælger at smide et ekstra punkt på vores problemtræ imellem konsekvenser o
 
 Opgavens primære fokus er mangel på viden om ulighed. Herunder ulighed mellem muligheder grundet køn, handicap, race, etnicitet, oprindelse, religion eller økonomisk eller anden status.
 
+# 20-10-2020
+### Sted
+SDU lokale u131 og projektgruppe lokale.
+### Fremmøde
+Alle dukkede op til tiden.
+Nicholas og Oscar er syge.
+### Notater til “seminar”
+Vi skal holde øje med hinanden og os selv med vores opgaver. Vi kan nemt komme til at sidde med en opgave alene som vi ikke kan overskue/finde ud af, selvom vi ikke selv ved at vi ikke kan finde ud af det. Her vil det være smart at be/spørge om hjælp, og evt sidde og lave opgaven sammen som en gruppe så alle er med på hvad det handler om.
+Til test, vi bør teste undervejs om vi er på rette vej. Dette er noget vi højst sandsynligt ikke selv kan, og derfor kan vi få rune til at teste vores program/ide ud fra kravene til et vejledningsmøde.
+Valideringstest:
+Laver udviklerne det rigtige program?
+Verifikation:
+Laver udviklerne programmet rigtigt?
+Blackbox test:
+Baseret udelukkende på kravene
+Whitebox test:
+Baseret på krav med kendskab til design og implementering
+### Dagsorden efter seminar
+Vi skal lave en plan for vores projekt. Vi skal få startet op stille og roligt med gennemførelsesfasen, lave krav osv til vores program.
+
+Rapporten skal nok være mellem 30-50 sider. A4 eller normal vides ikke endnu. Lone har rammerne for rapporten som kun skal offentliggøres.
+Det der skal afleveres i November er en “proforma” aflevering. Vi skal aflevere det vi har både program og rapport, og programmet SKAL kunne køre. Det skal kun være vores text program. Vi skal bare tilføje nogle enkelte af vores egne funktionaliteter og vores krav til programmet så vi har “gjort klar” til vores grafiske del.
+
+### Første snak med Rune - 15:40
+Det forventes ikke at vi har alle vores funktionelle krav med i vores første iteration af programmet.
+Vi skal på baggrund af problemanalysen lave "alle" vores funktionelle og ikke funktionelle krav til vores projekt.
+Vi må gerne implentere flere ting end hvad vi har skrevet ind i kravene, så længe vi kan understøtte at det er med til at løse problemet som vores spil skal løse.
+Hvis vi har flere krav end hvad vi kan nå, så skal vi finde ud af hvorfor, og hvordan vi kunne få det implentere det mere, hvis vi havde en iteration mere.
+Skriv ned hvis vi støder på nye krav osv undervejs og hvorfor, hvordan og hvorledes i gruppeloggen som vi kan referere til i rapporten, hvilket kommer til at se godt ud.
+
+Skriv ikke for meget belærende teori til afsnittende. Vi skal i stedet skrive hvordan VI vil bruge metoderne, og hvordan vi har udformet vores krav. Altså hvad det giver os af værdi, hvorfor osv.
+
+Skriv om vi fx har tænkt os at parprogrammere eller ej, hvordan vi holder øje med om alle når det de skal og hvordan det går osv.
+
+### Det vi har udarbejdet under “mødet”
+Lavet mappen “implementering”
+Dokument: Kravspecifikation
+Dokument: Design
+Prøvet at undersøge hvem der skal være vores repræsentant til grupperepræsentant mødet d. 29-10-2020
+### Valg vi har taget igennem dagen
+Vi vil have et økonomisystem bestående af 1 valuta.
+Vi skal have randomme ting til at foregå i hvert rum baseret på den randomme person man bliver når man spiller. Man vælger selv, hvilket af de 3 lande man vil blive født i.
+
+Vi skriver koden individuelt da 80% af gruppen synes at par-programmering osv er irriterende og noget lort. 
+Det vi gør i stedet er at vi uddelegere opgaver, hver person laver opgaverne individuelt og så kan vi sætte os i par og gennemgå det vi har lavet for hinanden og evaluere og give feedback på det. Derefter mødes hele gruppen og fortæller hinanden det der er lavet og hvordan dette fungere. 
+
+
