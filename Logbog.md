@@ -175,4 +175,32 @@ Vi skal have randomme ting til at foregå i hvert rum baseret på den randomme p
 Vi skriver koden individuelt da 80% af gruppen synes at par-programmering osv er irriterende og noget lort. 
 Det vi gør i stedet er at vi uddelegere opgaver, hver person laver opgaverne individuelt og så kan vi sætte os i par og gennemgå det vi har lavet for hinanden og evaluere og give feedback på det. Derefter mødes hele gruppen og fortæller hinanden det der er lavet og hvordan dette fungere. 
 
+# 22-10-2020
+### Sted
+Discord
+### Fremmøde
+Alle mødte klokken ~ 10
+### Dagsorden
+* Kig på kravene fra d. 20-10-2020 og se om der er noget der skal ændres
+* Start på designbeslutninger
+### Færdiggjorte arbejdsopgaver
+Kig på dokumentet “Designbeslutninger”
+
+### Andet
+Vi har besluttet os for at vores økonomisystem kommer til at køre som en integer attribut i vores player klasse, som vi kommer til at lave. Dette er fordi økonomien kommer til at fungere meget basalt, og derfor er det ikke nødvendigt med en hel klasse for sig selv til dette. 
+
+Spilleren får en given historie fra starten af, som bliver spillet igennem. I mellem hvert stadie sker der en transition, og her for spilleren udskrevet en tekst angående hvad der er sket transitionen. På denne måde vil en spiller kunne starte i Danmark, hvor dele af historien allerede er besluttet på forhånd, så der ikke er alt for mange forskellige muligheder for spilleren, men stadig nogle enkelte nogle. Dette kan være med til at lave et ‘læringsspil’ omkring ulighed nemmere, ved at spillerne ikke kan “ødelægge” og miste “pointen” angående ulighed. 
+
+Angående muligheder kunne der med økonomisystemet, findes nogle items som spilleren kunne “købe”. Herfra kunne der ske tilfældige ting i transitions mellem rummene, hvor spilleren skal tage nogle beslutninger. Ex:
+Spilleren har 1000$. Spilleren vælger at købe en telefon til 350$. Spilleren ender med at brække benet, som koster 850$ at få fixet. Spilleren har kun 750$ til rådighed, så spilleren skal vurdere om han vil sælge mobilen for fx 200$ og få lavet benet, eller beholde telefonen og ende med at gå i gæld. 
+
+Disklaimer eller lignende.
+Vi bruger ikke ægte statistiske data til at komme frem til vores randomme chancer for at ting sker. Fx er der IRL en % chance for rent vand i Uganda. I vores spil kan denne % være anderledes.
+
+Game over:
+Spilleren døde: Kunne det have været forhindret, ja eller nej
+Statistiske oversigter over dødsårsager eller ligende.
+Vise statistikkerne for det “liv” som spilleren levede igennem, hvor der også står, “hvis du havde boet i USA i denne klasse, så ville statistikkerne se sådan her ud:”
+Game over scene også:
+Statistikkerne for hvert stadie gemmes til dette stadie, og så kan spilleren til sidst klikke igennem de forskellige stadier han/hun har spillet igennem og få statistikken vist for stadiet i det land og fx USA. I stedet for at have statistikken i transitionsne.
 
