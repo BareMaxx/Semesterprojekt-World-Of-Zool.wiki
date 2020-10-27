@@ -134,7 +134,7 @@ Opgavens primære fokus er mangel på viden om ulighed. Herunder ulighed mellem 
 SDU lokale u131 og projektgruppe lokale.
 ### Fremmøde
 Alle dukkede op til tiden.
-Nicolas og Oscar er syge.
+Nicolas og Oskar er syge.
 ### Notater til “seminar”
 Vi skal holde øje med hinanden og os selv med vores opgaver. Vi kan nemt komme til at sidde med en opgave alene som vi ikke kan overskue/finde ud af, selvom vi ikke selv ved at vi ikke kan finde ud af det. Her vil det være smart at be/spørge om hjælp, og evt sidde og lave opgaven sammen som en gruppe så alle er med på hvad det handler om.
 Til test, vi bør teste undervejs om vi er på rette vej. Dette er noget vi højst sandsynligt ikke selv kan, og derfor kan vi få rune til at teste vores program/ide ud fra kravene til et vejledningsmøde.
