@@ -265,7 +265,39 @@ Start med det sværeste, det er en god idé, fordi det er ofte det som tager læ
 ### Næste møde
 Vi mødes torsdag d. 29-10-2020 klokken 10:00 på Discord. 
 
+# 29-10-2020
+### Fremmøde
+Alle mødte ~10 på Discord
 
-### Næste mødes
+### Sted
+Vi mødtes på Discord
+
+Dagsorden
+Lave klassediagrammer
+Fordele opgaver, som skal laves til tirsdag
+Få styr på hvad vi burde have med i rapporten til første aflevering
+
+### Andet
+Nøgler er consumables, når du har brugt en nøgle på den rigtige dør, så forsvinder den fra dit inventory for evigt.
+
+### Fordeling af arbejdsopgaver:
+* Game, Commands, Child/Adult/Old: Brügger, Max
+* Player, enums, InitGame: Patrick, Oskar
+* Item, event, randomness: Albert, Nicolas
+
+### Færdiggjorte arbejdsopgaver
+* Fordelt opgaver ud. Se “Andet”.
+* Lavet lidt mere på klassen diagrammet
+
+### Næste møde
+Søndag d. 1-11-2020 kl 17:00 til 17:30 over Discord.
+(Tirsdag d. 3-11-2020 på SDU.)
+
+Dagsorden
+Snak med hinanden om det kode som der er blevet skrevet i weekenden, og vær sikker på at alle er med på hvordan koden fungere i praksis, og hvad idéen er med den specifikke kode
+Kig på rapporten, og evt skriv afsnittene så det er skrevet
+https://docs.google.com/document/d/1GSR8-hs8zIanb1NyqQm4k5XY7JxvhxUJTImu9ptBe-c/edit# 
+
+Næste møde
 d. 3-11-2020 mødes vi i projektlokale. 
 Der skal bl.a. arbejdes på rapportskrivning, herunder problemformulering, underspørgsmål, afgrænsninger og hovedtekstområdet. (Det hele)
