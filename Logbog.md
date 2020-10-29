@@ -264,3 +264,8 @@ Start med det sværeste, det er en god idé, fordi det er ofte det som tager læ
 
 ### Næste møde
 Vi mødes torsdag d. 29-10-2020 klokken 10:00 på Discord. 
+
+
+### Næste mødes
+d. 3-11-2020 mødes vi i projektlokale. 
+Der skal bl.a. arbejdes på rapportskrivning, herunder problemformulering, underspørgsmål, afgrænsninger og hovedtekstområdet. (Det hele)
