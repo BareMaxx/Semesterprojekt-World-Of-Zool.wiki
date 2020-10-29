@@ -226,7 +226,7 @@ Vi har valgt en grupperepræsentant der skal til grupperepræsentant møde på t
 Vejledning med Rune
 ### Spørgsmål
 * Skal spillet være på et bestemt sprog?
- *  Bestemmer vi selv. Alt efter hvad der passer bedst til målgruppen.
+  *  Bestemmer vi selv. Alt efter hvad der passer bedst til målgruppen.
 * Designmæssig beslutning, kan etnicitet være en parameter for at vise ulighed, hvordan udføres det mest elegant? Skal vi undgå det? 
 * Vi har tænkt: Et tal for hver etnicitet som så vil blive ganget på alle tingene. Tallet skal være forskelligt fra land til land. 
   * Svar:
