@@ -204,6 +204,7 @@ Vise statistikkerne for det “liv” som spilleren levede igennem, hvor der ogs
 Game over scene også:
 Statistikkerne for hvert stadie gemmes til dette stadie, og så kan spilleren til sidst klikke igennem de forskellige stadier han/hun har spillet igennem og få statistikken vist for stadiet i det land og fx USA. I stedet for at have statistikken i transitionsne.
 
+# 27-10-2020
 ### Fremmøde
 Alle mødte til tiden, klokken 10:00 - 10:15.
 Nicolas er syg.
