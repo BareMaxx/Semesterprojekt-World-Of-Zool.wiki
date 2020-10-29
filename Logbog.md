@@ -204,3 +204,62 @@ Vise statistikkerne for det “liv” som spilleren levede igennem, hvor der ogs
 Game over scene også:
 Statistikkerne for hvert stadie gemmes til dette stadie, og så kan spilleren til sidst klikke igennem de forskellige stadier han/hun har spillet igennem og få statistikken vist for stadiet i det land og fx USA. I stedet for at have statistikken i transitionsne.
 
+### Fremmøde
+Alle mødte til tiden, klokken 10:00 - 10:15.
+Nicolas er syg.
+### Sted
+Projektlokale på SDU.
+### Dagsorden
+* Færdiggøre designbesutninger
+* Fordele arbejdsopgaver
+* Påbegynde programudvikling
+### Andet
+Vi har snakket om at vi snart skal have alle faktorerne for spillet på plads, så vi er helt 100% sikre på hvad der skal kunne ske i spillet.
+Vi har snakket om brugen af tekstfiler til beskrivelser af rum og statistik, dette blev vi enige om giver unødig kompleksitet til vores program, da vi ikke kommer til at bruge det til noget som helst i programmet. 
+Statistisk data for USA. Skal det være hele landet eller specifik stat. Vi startede med at sige at det skulle være en specifik stat, da der er store forskelle mellem staterne i USA. Dog ved nærmere eftertanke og mindre diskussion kom vi frem til at vi går med hel USA som land, da spillet ikke behøver sådan en kompleksitet, og vi ved at i hele USA at det koster penge at komme på sygehuset etc. Siden vi bruger til at finde statistik har også kun data for hele USA, og ikke kun én stat, hvilket giver anledning til at gå med hele landet. Hvis vi gik med én stat, så skulle vi have data fra flere forskellige sider, og her kunne vi støde på usikkerhed for om dataen er opsamlet på samme måde og behandlet på samme måde. https://data.un.org/ 
+
+Turn based spillestil. Det der menes at hvert stadie i spillet har en bestemt antal turns som man kan tage, før man vil komme videre til næste stadie. Fx:  du starter som barn, og har her fx 100 turns før du vil blive ung. En tur er her hver chat commando, hvor nogle enkelte elementer kan have flere turns for 1 tur. Fx at bruge en bog i skolen kunne fjerne 10 turns så du kun havde 90 turns tilbage osv.
+Når spilleren bevæger sig fra ungdom til voksen bliver rummet “hus” låst indtil spilleren køber et hus.
+Vi starter med at lave ét spilbart scenario færdigt først, så vi har noget der kan spilles igennem til første iteration.
+### Færdiggjorte arbejdsopgaver
+Vi har valgt en grupperepræsentant der skal til grupperepræsentant møde på torsdag d. 29-10-2020. Vores repræsentant er Oskar.
+Vejledning med Rune
+### Spørgsmål
+* Skal spillet være på et bestemt sprog?
+* *  Bestemmer vi selv. Alt efter hvad der passer bedst til målgruppen.
+* Designmæssig beslutning, kan etnicitet være en parameter for at vise ulighed, hvordan udføres det mest elegant? Skal vi undgå det? 
+* Vi har tænkt: Et tal for hver etnicitet som så vil blive ganget på alle tingene. Tallet skal være forskelligt fra land til land. 
+*  * Svar:
+
+
+* Er spillet for komplekst? 
+
+
+* Hvor meget tid skal vi bruge på henholdsvis programmering og ikke programmering?
+
+
+* Kan det trække ned hvis vi har planlagt for meget at vi vil nå? Ex vi kan lave det ene ud af de 3 lande, og så skrive i rapporten at hvis vi havde flere iterationer så ville vi implementere de andre to lande som skulle fungere sådan sådan og sådan. 
+
+
+
+Vi kan komme på krav som kunne være “nice to have” så det skriver vi ned under i “nice to have” og så kan vi implementere hvis vi har mere tid tilbage.
+
+Vi kan godt implementere løbende i nyere iterationer, dvs, vi kan godt starte med at lave en “playable” udgave som kun involverer Uganda, og så introducere Danmark/USA i senere iterationer.
+
+
+
+Lav en plan for hver implementeringsiteration, del arbejdsopgaver op, del det op imellem “Nice to have” og “Need to have”.
+Det er godt at have nedskrevet og stående, i forhold til rapportskrivning.
+Undgå etnicitet. 
+
+OVERVEJ -  (fucking god idé)
+Brug fiktive lande, i stedet for rigtige lande, så vi undgår en masse forklaringsproblemer.
+Skriv nogle linjer i rapporten om HVORFOR vi vælger at bruge fiktive lande, skriv hvilke lande vores fiktive lande er inspireret af. 
+
+Lav diagrammer og tidsplaner, udfyld dem løbende, det er godt stof til rapporten.
+
+Start med det sværeste, det er en god idé, fordi det er ofte det som tager længst tid. - Risk driven development
+
+
+### Næste møde
+Vi mødes torsdag d. 29-10-2020 klokken 10:00 på Discord. 
