@@ -317,15 +317,15 @@ Albert og Nicolas ændringer i kode:
 - Implementeret simpel Item klasse samt de afledte klasser Book og Key
 - Implementeret en random engine som kan returnere tilfældige tal og udfaldet af en event der har en given sandsynlighed for succes
 - (Implemenetering af events er undladt for nu)
-### Fede spørgsmål :)
+### Fede spørgsmål
 - Hvad er planen med Child, Adult og Old klassen?
-  - 
+ - 
 - Hvor mange turns i hvert stadie?
-  - 
+ -  
 - Hvad gør vi med Rooms, de skal kunne "låses", dog er der ingen sat på dem?
-  - 
+ -  
 - ReadBook osv, metoder i player klassen?
-  - nej
+ -  nej
 
 ### Næste møde
 Tirsdag d. 3-11-2020 kl 10 på SDU
