@@ -302,7 +302,7 @@ Næste møde
 d. 3-11-2020 mødes vi i projektlokale. 
 Der skal bl.a. arbejdes på rapportskrivning, herunder problemformulering, underspørgsmål, afgrænsninger og hovedtekstområdet. (Det hele)
 
-# 03-11-2020
+# 01-11-2020
 ### Fremmøde
 Alle mødte ~17 på Discord
 
@@ -314,9 +314,9 @@ Gennemgå den kode vi hver især har lavet
 
 ### Andet
 Albert og Nicolas ændringer i kode:
-* Implementeret simpel Item klasse samt de afledte klasser Book og Key
-* Implementeret en random engine som kan returnere tilfældige tal og udfaldet af en event der har en given sandsynlighed for succes
-* (Implemenetering af events er undladt for nu)
+- Implementeret simpel Item klasse samt de afledte klasser Book og Key
+- Implementeret en random engine som kan returnere tilfældige tal og udfaldet af en event der har en given sandsynlighed for succes
+- (Implemenetering af events er undladt for nu)
 ### Fede spørgsmål :)
 - Hvad er planen med Child, Adult og Old klassen?
   - 
