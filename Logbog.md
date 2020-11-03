@@ -301,3 +301,37 @@ https://docs.google.com/document/d/1GSR8-hs8zIanb1NyqQm4k5XY7JxvhxUJTImu9ptBe-c/
 Næste møde
 d. 3-11-2020 mødes vi i projektlokale. 
 Der skal bl.a. arbejdes på rapportskrivning, herunder problemformulering, underspørgsmål, afgrænsninger og hovedtekstområdet. (Det hele)
+
+# 03-11-2020
+### Fremmøde
+Alle mødte ~17 på Discord
+
+### Sted
+Vi mødtes på Discord
+
+### Dagsorden
+Gennemgå den kode vi hver især har lavet
+
+### Andet
+Albert og Nicolas ændringer i kode:
+* Implementeret simpel Item klasse samt de afledte klasser Book og Key
+* Implementeret en random engine som kan returnere tilfældige tal og udfaldet af en event der har en given sandsynlighed for succes
+* (Implemenetering af events er undladt for nu)
+### Fede spørgsmål :)
+- Hvad er planen med Child, Adult og Old klassen?
+  - 
+- Hvor mange turns i hvert stadie?
+  - 
+- Hvad gør vi med Rooms, de skal kunne "låses", dog er der ingen sat på dem?
+  - 
+- ReadBook osv, metoder i player klassen?
+  - nej
+
+### Næste møde
+Tirsdag d. 3-11-2020 kl 10 på SDU
+
+### Dagsorden
+* Snakke om hvordan events skal fungere - Hvilke events skal vi bruge? Hvornår kan events ske?
+* Gennemgå Max’ spørgsmål
+* Hvordan skal det turn-based gameplay fungere (hvor mange har man og hvor mange skal man bruge)
+* Hvordan måler vi score?
