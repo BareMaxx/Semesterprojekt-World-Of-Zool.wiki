@@ -379,16 +379,112 @@ Opgaver til torsdag
 Albert:
 - Event
 - (Løsning på køb af items)
+
 Patrick/Oskar:
 - WORK
 - SIT
+
 Christian:
 - LOOK
+
 Max:
 - Turn based system
 - (Løsning på køb af items)
+
 Nicolas:
 - Room
 
 ### Dagsorden
 Hvad nu hvis der var et time skip efter barndommen, hvor den ud fra penge og knowledge points beslutter sig for, hvor god en uddannelse, du har fået? Bare lige en idé.
+
+# 05-11-2020
+### Fremmøde
+Alle er dukket op.
+
+### Sted
+Vi mødtes på Discord klokken 11:30
+
+### Dagsorden
+Diskutere hvordan ‘Item’ skal kunne købes
+Arbejde videre på koden
+
+### Andet
+Ved sidste møde blev det diskuteret hvordan vi skulle gøre instanser af ‘Item’ købelige. Max foreslog at implementere funktionalitet i Item klasse, mens Albert foreslog at implementere funktionaliteten i en ny klasse ved navn ‘PurchaseableItem’. Et flertal i gruppen stemte for at funktionaliteten skulle implementeres ved brug af ‘PurchaseableItem’ klassen.
+
+### Næste møde
+Lørdag den 7. november kl 12 på Discord
+Søndag den 8. november kl 12 på Discord
+### Dagsorden
+Rapportskrivning
+
+# 07-11-2020
+### Fremmøde
+Christian havde på forhånd sagt han ikke kunne møde ved mødets start men at han muligvis kom til senere.
+
+Ellers mødte alle på nær Oskar på Discord kl 12:00.
+
+### Sted
+Vi mødtes på Discord klokken 12:00
+
+### Dagsorden
+Dokumentere designbeslutninger
+Skrive rapport
+Arbejde på at færdiggøre første iteration af produktet
+
+### Andet
+
+Forslag til sygdomssystem:
+Man har en given chance for at blive syg, som er fastsat efter en bestemt mængde ture, chancen for at blive syg er også påvirket af din FamilyEconomy, Country og Gender. 
+Derefter har du en bestemt mængde ture for at blive rask, som du kun kan gøre ved at køre en “Cure” i hospitalsshop. Måske have et stringarray med navne på sygdomme i, hvor navnet på den sygdom du får tilfældigt bliver valgt. 
+
+Skadessystem - man har en fastssat chance for at blive skadet hvis man arbejder, som er bestemt af FamilyEconomy, Country og Gender, hvis man får en skade, så skal man betale på hospitalet for at få den fjernet, hvis man får en skade mens man er skadet så kan man ikke arbejde længere. 
+
+Implementer en løsning, som gør det muligt at 
+
+### Næste møde
+Søndag den 8. november kl 12 på Discord
+
+### Dagsorden
+Fortsat arbejde på det vi mangler.
+
+# 08-11-2020
+### Fremmøde
+Alle mødte ~12:00 på Discord. Med undtagelse af Oskar, han havde tekniske problemer med sin computer.
+
+### Sted
+Vi mødtes på Discord
+
+### Dagsorden
+* Færdiggøre første iteration af programmet
+* Færdiggøre dokumentationen af første iteration
+
+### Andet
+
+
+### Næste møde
+Tirsdag den 10. november kl 14:00 på SDU. Til gruppeaktivitet med Rune.
+
+### Dagsorden
+
+# 12-11-2020
+### Fremmøde
+Alle undtagen Brügger mødte på klokken ~10:00
+
+### Sted
+Vi mødtes på Discord
+
+### Dagsorden
+Snak om trelagsmodellen
+
+### Andet
+Vi bruger Scene Builder til spillets grafiske del.
+Præsentationslaget
+Alt teksten i spillet, er vores præsentationslag
+Applikationslaget
+Alle metoder der henter og udregner informationer ud fra forskellige ting, og får “printet” er vores applikationslag
+
+### Næste møde
+Tirsdag d.17-11-2020 klokken 12:00 på SDU. 
+
+### Dagsorden
+
