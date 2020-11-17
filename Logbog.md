@@ -332,3 +332,63 @@ Tirsdag d. 3-11-2020 kl 10 på SDU
 * Gennemgå Max’ spørgsmål
 * Hvordan skal det turn-based gameplay fungere (hvor mange har man og hvor mange skal man bruge)
 * Hvordan måler vi score?
+
+# 03-11-2020
+### Fremmøde
+* Alle mand er dukket op! YAY
+
+### Sted
+* Vi mødtes på SDU klokken 11:00
+
+### Dagsorden
+* Snakke om hvordan events skal fungere - Hvilke events skal vi bruge? Hvornår kan events ske?
+* Gennemgå Max’ spørgsmål
+* Rapport
+* Hvordan skal det turn-based gameplay fungere (hvor mange har man og hvor mange skal man bruge)
+* Hvordan måler vi score?
+
+### Andet
+Hvad er planen med Child, Adult og Old klassen, hvordan skal de fungere. Er det korrekt forstået at de skal lave et “nyt” game men med samme spiller, hvorfor giver det mening?
+- Se master, der er det lavet.
+Hvor mange turns i hvert stadie? Turn-systemet generelt.
+
+
+Hvad gør vi med Rooms, de skal kunne "låses", dog er der ingen sat på dem?
+- Albert gør det.
+ReadBook osv, metoder i player klassen?
+
+
+
+Events bliver kaldt fra Game (eller en af de afledte klasser). Game (eller en af de afledte klasser) har en ArrayList over de events som kan forekomme i spillet. Der er en generisk klasse der repræsenterer events der indeholder en beskrivelse og en funktion der returnerer en outcome som fortæller hvorvidt en event forekommer.
+
+Når playeren bliver syg bør det koste turns for at blive rask igen. Der kan eventuelt være forskel på hvor mange turns det koster alt efter hvilket land man bor i.
+### Vejledning med Rune
+**Spørgsmål**
+Hvor meget skal vi skrive til hvert afsnit i rapporten (omfanget af rapporten)
+Rapporten skal være færdig i det omfang som vi vil have feedback på
+Hvad skal vi have færdigt (rapport-mæssigt) til første aflevering 
+(Står på BB og ovenstående spørgsmål)
+**Runes råd:**
+Prioriteringsliste til program - giver godt stof til rapporten 
+Tidsplan - giver godt stof til rapporten 
+
+
+
+### Næste møde
+Opgaver til torsdag
+Albert:
+- Event
+- (Løsning på køb af items)
+Patrick/Oskar:
+- WORK
+- SIT
+Christian:
+- LOOK
+Max:
+- Turn based system
+- (Løsning på køb af items)
+Nicolas:
+- Room
+
+### Dagsorden
+Hvad nu hvis der var et time skip efter barndommen, hvor den ud fra penge og knowledge points beslutter sig for, hvor god en uddannelse, du har fået? Bare lige en idé.
