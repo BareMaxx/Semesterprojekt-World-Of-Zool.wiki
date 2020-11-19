@@ -488,3 +488,33 @@ Tirsdag d.17-11-2020 klokken 12:00 på SDU.
 
 ### Dagsorden
 
+# 17-11-2020
+### Fremmøde
+Alle mødte omkring klokken 12:00 - 12:15.
+Oskar havde en akut tid ved lægen, så han mødte lidt senere.
+
+### Sted
+SDU projektlokale.
+
+### Dagsorden
+Få Github wiki up to date med logbøgerne
+Start på grafisk iteration af spillet med JavaFX
+Find ud af hvordan vi kommer til at køre implementeringen af denne grafiske repræsentation af vores spil
+
+### Andet
+Vi har besluttet os for at vi bruger Scenebuilder til at lave spillets grafiske elementer. Dette gøres på baggrund af at implementeringen af de forskellige grafiske elementer fungerer meget nemt i Scenebuilder i forhold til at skrive det manuelt i koden. Scenebuilder kan også nemt sætte gang i vores EventHandlers, hvilket også vil gøre vores arbejde nemmere. Alt i alt vil dette gøre at vi kommer til at spare store mængder tid på den grafiske del, hvor vi samtidigt kan få et meget pænere grafisk design.
+
+**Vejledning med Rune**
+**_Vi skal få kigget på hver klasse og få vurderet hvilket lag den klasse hører til. Dette kan/skal vi bruge i rapporten. _**
+Vi kommer ikke til at blive spurgt ind til hvordan vi har programmeret knapper osv i grafiske ting. Her ville vi komme til at blive spurgt om, hvilket lag knappen fx sender en kommando til osv.
+Vi skal skrive ned de tanker vi gør os til vores design af de grafiske elementer. Dette kunne fx være storyboards etc, hvilket er virkelig godt til vores rapport. 
+Fx: Knowledgepoints kunne have et ikon som en hjerne => Brain = Knowledge.
+Når vi tager en beslutning (Hvilket oftest er en designbeslutning), så skal vi beskrive hvorfor vi har taget den beslutning. Det skal ikke være “Jeg læste på nettet det skulle man”, det skal være noget som man har “analyseret” sig frem til. Det behøver ikke være lange beslutninger men på et par linjer. 
+Vi skal sende noget materiale med næste gang så han kan give os noget feedback på ting. Dette kunne fx. være vores klassediagram, lagdeling, stykke af rapporten osv.
+
+
+### Næste møde
+19-11-2020 klokken 10 på Discord
+
+### Dagsorden
+Lav lagdelingsdiagram
