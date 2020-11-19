@@ -487,6 +487,7 @@ Alle metoder der henter og udregner informationer ud fra forskellige ting, og f�
 Tirsdag d.17-11-2020 klokken 12:00 på SDU. 
 
 ### Dagsorden
+Start på iteration 2.
 
 # 17-11-2020
 ### Fremmøde
