@@ -272,7 +272,7 @@ Alle mødte ~10 på Discord
 ### Sted
 Vi mødtes på Discord
 
-Dagsorden
+### Dagsorden
 Lave klassediagrammer
 Fordele opgaver, som skal laves til tirsdag
 Få styr på hvad vi burde have med i rapporten til første aflevering
@@ -293,12 +293,12 @@ Nøgler er consumables, når du har brugt en nøgle på den rigtige dør, så fo
 Søndag d. 1-11-2020 kl 17:00 til 17:30 over Discord.
 (Tirsdag d. 3-11-2020 på SDU.)
 
-Dagsorden
+### Dagsorden
 Snak med hinanden om det kode som der er blevet skrevet i weekenden, og vær sikker på at alle er med på hvordan koden fungere i praksis, og hvad idéen er med den specifikke kode
 Kig på rapporten, og evt skriv afsnittene så det er skrevet
 https://docs.google.com/document/d/1GSR8-hs8zIanb1NyqQm4k5XY7JxvhxUJTImu9ptBe-c/edit# 
 
-Næste møde
+### Næste møde
 d. 3-11-2020 mødes vi i projektlokale. 
 Der skal bl.a. arbejdes på rapportskrivning, herunder problemformulering, underspørgsmål, afgrænsninger og hovedtekstområdet. (Det hele)
 
@@ -520,7 +520,8 @@ Vi skal sende noget materiale med næste gang så han kan give os noget feedback
 ### Dagsorden
 Lav lagdelingsdiagram
 
-#19-11-2020
+# 19-11-2020
+
 ### Fremmøde
 Alle mødte klokken 10 på Discord
 
@@ -540,7 +541,8 @@ Tirsdag den 24. november kl 12:00 på SDU
 ### Dagsorden
 Videre arbejde på den grafiske del af projektet
 
-#24-11-2020
+# 24-11-2020
+
 ### Fremmøde
 Alle undtaget Nicolas mødte klokken 12. Nicolas mødte klokken 14.
 
@@ -578,7 +580,7 @@ Implementation af løsning er hvordan vi har implementeret løsningen.
 25. November kl 10.00 Ø4-616-B2
 26. November kl 10.00 Ø4-616-B2
 
-#25-11-2020
+# 25-11-2020
 ### Fremmøde
 Alle undtaget Max mødte klokken 10. Max kunne ikke kommet grundet hans mangel på bil, hvilket gruppen har vedtaget.
 
