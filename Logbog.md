@@ -519,3 +519,92 @@ Vi skal sende noget materiale med næste gang så han kan give os noget feedback
 
 ### Dagsorden
 Lav lagdelingsdiagram
+
+#19-11-2020
+### Fremmøde
+Alle mødte klokken 10 på Discord
+
+### Sted
+Discord
+
+### Dagsorden
+Klassediagram som viser lagdeling af vores program
+Videre arbejde på den grafiske del af projektet?
+
+### Andet
+(Gruppemøde om statistik søndag den 22. november kl 10)
+
+### Næste møde
+Tirsdag den 24. november kl 12:00 på SDU
+
+### Dagsorden
+Videre arbejde på den grafiske del af projektet
+
+#24-11-2020
+### Fremmøde
+Alle undtaget Nicolas mødte klokken 12. Nicolas mødte klokken 14.
+
+### Sted
+SDU
+
+### Dagsorden
+Videre arbejde på den grafiske del af projektet
+
+### Andet
+Vi har besluttet at lave Old stadiet om til et stadie som gør at man bare dør. Man kan intet i Old stadiet og derfor giver det ikke mening at skulle spille en bestemt mængde turns i det stadie, hvor man bare venter på at dø. I stedet bliver det sådan at ligeså snart man rammer Old stadiet, så bliver der skippet en bestemt mængde år alt efter, hvordan man har klaret spillet, og så ender man med at dø.
+Det er besluttet at man i Adult stadiet har 100 turns, som gør at man bliver 54 år gammel, når alle turns er brugt op, og at man blev 21 år i Child stadiet. 
+
+### Færdiggjorde ting:
+Max færdiggjorde age systemet
+Outside UI
+
+### Vejledning med Rune:
+**Lagdelingen**
+Hvorfor er der commands i domæne laget? Er det meningen, eller kan de være et andet sted såsom præsentation?
+Holde os fra at have et controller lag og i stedet have det i præsentation. Det er fint nok, men det er ikke nødvendigt. Grunden til at vi har gjort det er for at vise at det er den der er broen mellem vores præsentation og domæne laget. Anbefales at vi fjerner vores pile der peger opad da det kan være forvirrende, hvis nogle i gruppen ikke ved at det ikke er en afhængigheds pil. Vi bliver vurderet som nogle formidlere, og vi skal derfor tænke om det forbedrer vores budskab. 
+Fyr ned i rapporten det vi har taget af beslutninger, såsom HVORFOR vi har valgt at vise controller laget mellem præsentation og domæne, hvis det er noget vi kan argumenterer for i rapporten, så ser det godt ud.
+Vores begrundelse for controller laget er meget bedre end vores begrundelse for pilen så vær sikker på at det er skrevet ind i rapporten. 
+Lad være med at have smileys osv i rapporten pga ældre censorer der bliver sure.
+**Metodeafsnit samt begrebsdefinitioner …. afsnittet**
+Vigtigt afsnit.
+“Hvis vi har brugt kanvan” så skriver man i begrebsdefinitioner et afsnit på MAX 10 linjer, som beskriver hvad kanvan er. (Todo, during, done). Metode er en beskrivelse af hvorfor vi har valgt hvad den giver os og hvordan vi har benyttet den. Faglig beskrivelse er, hvad denne “metode” er. 
+Ikke noget om hvordan det er gået med at bruge metoden!!!!!!!!!
+
+**Løsningsdesign og implementation af løsning**
+Løsningsdesign der sidder vi og skriver hvordan vi har tænkt os at implementere løsningen.
+Implementation af løsning er hvordan vi har implementeret løsningen.
+
+### Næste møde
+25. November kl 10.00 Ø4-616-B2
+26. November kl 10.00 Ø4-616-B2
+
+#25-11-2020
+### Fremmøde
+Alle undtaget Max mødte klokken 10. Max kunne ikke kommet grundet hans mangel på bil, hvilket gruppen har vedtaget.
+
+### Sted
+SDU
+
+### Dagsorden
+Lave videre på JavaFX og refactoring af koden.
+Skrive kommentarer (Nicolas/Oskar)
+
+### Andet
+Vi mødes i et projektlokale, for at arbejde på javaFX og den grafiske brugerflade. 
+
+Max møder ikke da han ikke har bil, det er efter aftale. 
+
+Snak om hvordan knowledgepoint fungerer -> Patricks idé: 
+Spilleren skal læse 3 bøger for at øge sit “niveau” og opgradere til at få et højere lønniveau, samtidig så indstil det så i danmark er din løn dit “uddannelsesniveau” opløftet i 2, i amerika er det ganget med 2 og i Uganda er det logaritmisk.
+
+Vi blev enige om at hver controller har en reference til Run-klassen og dens primaryStage. Controlleren er ansvarlig for at køre metoder på Run-klassen, såsom processCommand og changeScene.
+
+Vi har nu lavet et præsentationslag og et controllerlag som snakker med vores domainlag. 
+
+### Næste møde
+26. November kl 10.00, Studiecelle Syd 1 Ø1-600A-2
+Sickness og accidents skal tweakes
+Knowledgepoint implementation
+Score system og en end-of-game screen
+
+
