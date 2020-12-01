@@ -609,4 +609,43 @@ Sickness og accidents skal tweakes
 Knowledgepoint implementation
 Score system og en end-of-game screen
 
+# 26-11-2020
+
+### Fremmøde
+Albert og Christian mødte klokken 10. Max mødte klokken 10:40 på grund af hentning af bil fra værksted. Godkendt af gruppen.
+Oskar kommer ikke pga tømmermænd, hvilket er stupid. 
+Nicolas har ikke givet lyd fra sig, måske passer han hans hund?
+Patrick kunne ikke i dag, hvilket er godkendt af gruppen.
+
+### Sted
+SDU, hvor vi endte med at gå hjem til Brügger.
+
+### Dagsorden
+* Lave videre på JavaFX
+* Refactoring af koden.
+* Implementere:
+  * Alle komandoer
+  * Sickness og accidents skal tweakes
+  * Knowledgepoint implementation
+  * Score system og en end-of-game screen
+
+### Andet
+Vi mødtes på SDU i det bookede “lokale”. 
+Vi fandt rimelig hurtigt ud af at lokalet var skod, så vi tog hjem til Brügger i stedet for.
+Vi fandt her ud af at mængden af turns som readBook() skal tage skal afhænge af hvor mange knowledgePoints den angivne bog har. Derudover skal prisen på bøgerne også afhænge af den mængde knowledgePoints bogen har, samt hvilket land man er født i. 
+
+Skal kunne rykke imellem de forskellige økonomiklasser, alt efter hvor mange knowledgePoints spilleren har. Starter spilleren som en rig person, men vælger ikke at læse nogle bøger, så kan spilleren ryge ned i en økonomiklasse under rig. Er en person født fattig, men læser alle bøgerne, så kan personen havne i middelklassen osv.
+
+En håndtering af ovenstående game feature er blevet tilføjet. Bøgernes priser og knowledgepoints er justeret. Spilleren rykker økonomiklasse alt efter hvor mange knowledgepoints spilleren har. Der er også blevet justeret hvor mange turns det tager og læse en bog, hvilket sker ud fra hvor mange knowledgepoints bogen har.
+
+En kontroller der håndterer loading af ressourcer er blevet tilføjet på kontroller-laget. Når spilleren vælger land i startmenuen loades de rigtige billeder i Home rummet (kun Home).
+
+Koden er blevet refactored så de fleste ubrugte referencer er fjernet, og så der er en mere konsekvent stil igennem det meste af projektet. Et skelet for hvert rum er også blevet lavet i FXML, klar til at blive furnished med rigtige grafiske elementer.
+
+### Næste møde
+1. December kl. 10.00 på SDU
+
+
+
+
 
