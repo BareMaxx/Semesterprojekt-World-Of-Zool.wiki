@@ -681,7 +681,9 @@ Nice to have:
 * Sicknesses specifikke til det land man starter i
 
 **Gennemsnitslevealder**
+
 Gender multiplier:
+
 Multiplieren for gennemsnitslevealderen mellem kønnene er blevet udregnet på følgende måde , hvor tallene stammer fra vores designbeslutninger for lande, hvilket var således: 
 
 ![formel](https://i.imgur.com/0PtSGAM.png)
