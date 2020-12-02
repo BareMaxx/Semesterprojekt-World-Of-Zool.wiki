@@ -646,6 +646,53 @@ Koden er blevet refactored så de fleste ubrugte referencer er fjernet, og så d
 1. December kl. 10.00 på SDU
 
 
+# 01-12-2020
+
+### Fremmøde
+Alle som vi havde regnet med ville komme er fremmødte ~ klokken 09:00.
+Nicolas kom kl 11.00
+
+### Sted
+SDU, projekt lokale
+
+### Dagsorden
+* Find ud af “alle konkrete” arbejdsopgaver der mangler i koden
+* Arbejd videre på GUI
+* Arbejd
+
+### Andet
+**Arbejdsopgaver**
+
+Need to have:
+* GUI
+  * Popups
+  * Inventory
+  * Shop
+  * Death-screen
+* Score-system 
+* Old stage
+  * Tweak adult stage så man dør det rigtige tidspunkt
+* Man skal kunne arbejde når man er syg/skadet
+* Playtesting
+* Sickness and event tweak
+
+Nice to have:
+* Shop specifik til land / randomized shop
+* Sicknesses specifikke til det land man starter i
+
+**Gennemsnitslevealder**
+Gender multiplier:
+Multiplieren for gennemsnitslevealderen mellem kønnene er blevet udregnet på følgende måde , hvor tallene stammer fra vores designbeslutninger for lande, hvilket var således: 
+
+![formel](https://i.imgur.com/0PtSGAM.png)
+Beregningen resulterede i at at kvinder i gennemsnit levede 1.05 gange længere end mænd.  
+
+### Næste møde
+02-12-2020, SDU projektlokale Ø4-616b-2 klokken 9.
+
+**Dagsorden**
+* Arbejd videre på GUI
+* Arbejd
 
 
 
