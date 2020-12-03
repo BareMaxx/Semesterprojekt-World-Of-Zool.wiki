@@ -682,12 +682,10 @@ Nice to have:
 
 **Gennemsnitslevealder**
 
-Gender multiplier:
+_Gender multiplier_
+Multiplieren for gennemsnitslevealderen mellem kønnene er blevet udregnet på følgende måde ![formel](https://i.imgur.com/0PtSGAM.png), hvor tallene stammer fra vores designbeslutninger for lande, hvilket var således: 
 
-Multiplieren for gennemsnitslevealderen mellem kønnene er blevet udregnet på følgende måde , hvor tallene stammer fra vores designbeslutninger for lande, hvilket var således: 
-
-![formel](https://i.imgur.com/0PtSGAM.png)
-
+![designbeslutninger](https://i.imgur.com/HNqZVvr.png)
 Beregningen resulterede i at at kvinder i gennemsnit levede 1.05 gange længere end mænd.  
 
 ### Næste møde
@@ -697,5 +695,81 @@ Beregningen resulterede i at at kvinder i gennemsnit levede 1.05 gange længere 
 * Arbejd videre på GUI
 * Arbejd
 
+# 02-12-2020
+
+### Fremmøde
+Alle fremmødte ~ 09:00
+Patrick kommer for sent, ca 20 minutter.
+Brügger sov over sig og mødte klokken 12.
+Oskar arbejder hjemmefra i starten da han har fået en akut tid ved lægen, hvilket gruppen godkender. Oskar kommer måske bagefter.
+
+### Sted
+SDU, projekt lokale Ø4-616b-2
+
+### Dagsorden
+* Arbejd videre på GUI
+* Arbejd
+
+### Andet
+Arbejdsopgaver udarbejdet d. 01-12-2020
+
+Need to have:
+* GUI
+  * Popups
+  * Inventory
+  * Shop
+  * Death-screen
+* Score-system
+* Old stage
+  * Tweak adult stage så man dør det rigtige tidspunkt
+* Man skal kunne arbejde når man er syg/skadet
+* Playtesting
+* Sickness and event tweak
+
+Nice to have:
+* Shop specifik til land / randomized shop
+* Sicknesses specifikke til det land man starter i
+
+
+**Gennemsnitslevealder**
+
+_Gender multiplier_
+
+Multiplieren for gennemsnitslevealderen mellem kønnene er blevet udregnet på følgende måde:
+
+![formel](https://i.imgur.com/0PtSGAM.png), 
+
+hvor tallene stammer fra vores designbeslutninger for lande, hvilket var således: 
+
+![designbeslutninger](https://i.imgur.com/HNqZVvr.png)
+
+Beregningen resulterede i at at kvinder i gennemsnit levede 1.05 gange længere end mænd.  
+Der bliver ikke implementeret så rige mennesker lever længere end fattige mennesker, dette sker på baggrund af denne kilde: De rige lever ikke SÅ meget længere end de fattige ... men forskellen vokser – Københavns Universitet (ku.dk)
+Som siger at der kun er få års forskel i levealderen mellem rige og fattige mennesker, forskellen vokser dog for hvert år, men lige nu er det ikke nok til at det har prioritet til at blive implementeret.
+
+_Country age multiplier_
+
+Multiplieren for gennemsnitslevealderen i hvert land skal udregnes.
+Der tages udgangspunkt i at 58 år er standard levealderen. Dette er det for mænd i Uganda.
+Her kan der så beregnes en multiplier for, hvor mange år de andre lande lever i forhold til Uganda.
+Udregningerne bliver så til at “USA” lever 1,3 gange længere end Uganda, hvor Danmark lever 1,35 gange længere end Uganda, som kan ses på billedet under
+
+Dette er udregnet ud fra mændenes levealder i hvert land, da der også er udregnet en multiplier for hvor lang tid kvinder lever i forhold til mænd, som også skal indregnes.
+
+**Programmer art**
+
+Programmer art refers to temporary assets added by the programmer to test functionality. When creating the graphics, speed is a priority and aesthetics are secondary (if they are given any consideration at all). In fact, programmer art might be intentionally bad, to draw attention to the fact that the graphics are merely placeholders and should not be shipped with the final product. This practice might also speed its replacement.
+(https://en.wikipedia.org/wiki/Programmer_art)
+
+**Sickness and event tweak**
+
+Før blev sickness og damage brugt hver for sig, nu bliver randomEvent brugt der vælger en random af de to og kalder den valgte. Chancen for at blive syg eller skadet er blevet sat ned for at gøre spillet mere spilbart. Alt efter hvilket land playeren er i er der forskellige sygdomme, alle lande har cancer og AIDS, men diabetes, depression og tuberkulose er specifikke til det givne land. 
+
+### Næste møde
+03-12-2020 klokken 9 på Discord
+
+### Dagsorden
+* Arbejd videre på GUI
+* Arbejd
 
 
