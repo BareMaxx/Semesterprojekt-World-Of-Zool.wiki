@@ -711,7 +711,7 @@ SDU, projekt lokale Ø4-616b-2
 * Arbejd
 
 ### Andet
-Arbejdsopgaver udarbejdet d. 01-12-2020
+**Arbejdsopgaver udarbejdet d. 01-12-2020**
 
 Need to have:
 * GUI
@@ -729,6 +729,13 @@ Need to have:
 Nice to have:
 * Shop specifik til land / randomized shop
 * Sicknesses specifikke til det land man starter i
+
+**Færdiggjorte arbejdsopgaver**
+* Old stage
+  * Tweak adult stage så man dør det rigtige tidspunkt
+* Sickness and event tweak
+* GUI
+  * Popups
 
 
 **Gennemsnitslevealder**
