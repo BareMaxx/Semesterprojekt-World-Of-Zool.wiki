@@ -914,6 +914,7 @@ Programmer art refers to temporary assets added by the programmer to test functi
 Før blev sickness og damage brugt hver for sig, nu bliver randomEvent brugt der vælger en random af de to og kalder den valgte. Chancen for at blive syg eller skadet er blevet sat ned for at gøre spillet mere spilbart. Alt efter hvilket land playeren er i er der forskellige sygdomme, alle lande har cancer og AIDS, men diabetes, depression og tuberkulose er specifikke til det givne land. 
 
 **GUI**
+
 Spillerens Economy class skal kunne ses på Overlay GUI mens man spiller.
 Sygdom og injuries skal kunne ses på Overlay GUI.
 Scoren kan også ses på Overlay GUI, omkring turns og age.
