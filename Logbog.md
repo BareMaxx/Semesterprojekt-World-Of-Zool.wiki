@@ -934,5 +934,67 @@ Scoren bliver udregnet ud fra disse faktorer:
 
 ### Dagsorden
 
+# 07-12-2020
+### Fremmøde
+Alle fremmødte ~9:00, undtagen Oskar der mødte 9:30
+### Sted
+SDU
+
+### Dagsorden
+* Gennemgå kode
+* Arbejde videre på kode
+  * Implementere score
+  * Death-screen
+  * Knowledgepoints, economy og score på GUI overlay
+
+### Andet
+
+**Gennemgå kode**
+
+Koden bag vores GUI er blevet gennemgået fælles på skærmen i vores projektlokale. Vi har her prøvet at give alle en forståelse for, hvordan programmet virker, samt hvorfor vi har gjort som vi har gjort.
+
+**Score system**
+
+Vi besluttede ikke at implementere en score i spillet. Grunden til dette var at man kunne opnå samme effekt ved at vise en faktabaseret gameover skærm. 
+Det ville derfor være tidsbesparende, 
+
+**Stage/Adult/alder**
+
+_Death-screen_
+
+Vi havde muligheden for nogle forskellige dødsskærme.
+Vi havde en mulighed der hed at alle dødsskærmene var billeder som var tilpasset de forskellige lande med de forskellige dødsårsager. 
+Den anden mulighed vi havde der hed hed at alle dødsskærmene var tekst, hvor noget af teksten var ændret ud fra det land man spiller i, og ift hvad man døde af. 
+Vi valgte her at gå med den anden mulighed, hvor indholdet er beskrevet nedenfor:
+
+Dødsskærmen skal indeholde en række generiske brødtekst-elementer. Ala.
+* You died of …, the chance of dying to … is ...
+* You were born in ….
+* Your age was ...
+* Your starting economy class was … and your current class is …
+* Your final sum of money is ….
+* Your final stage was …
+* Your knowledge points were ….
+
+**Arbejdsopgaver**
+
+(udarbejdet d. 07-12-2020)
+
+_Need to have:_
+
+* GUI
+  * Death-screen
+  * Arbejde / heal / sleep
+  * Score-system
+  * Playtesting
+
+_Nice to have:_
+
+  * Shop specifik til land / randomized shop
+  * Sicknesses specifikke til det land man starter i
+
+
+### Næste møde
+08-12-2020 kl 09:00 (semesterprojekt lokale)
 
 
