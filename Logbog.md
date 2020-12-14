@@ -1133,7 +1133,7 @@ Discord
 
 ### Dagsorden
 * Rapportskrivning…
-  * ![REEEE](https://i.imgur.com/pLnnvo8.png)
+  * ![REEEE](https://i.imgur.com/4qy7Grl.png)
 
 
 ### Andet
