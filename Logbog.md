@@ -997,4 +997,155 @@ _Nice to have:_
 ### Næste møde
 08-12-2020 kl 09:00 (semesterprojekt lokale)
 
+# 08-12-2020
+### Fremmøde
+Alle fremmødte ~9:00
+### Sted
+SDU mødelokale
+
+### Dagsorden
+* Gennemgå kode
+* Arbejde videre på kode
+
+**Need to have:**
+* GUI
+  * Death-screen
+  * Billeder skal loades ud fra land
+* Playtesting
+* Billeder / graphics
+
+**Nice to have:**
+* Shop specifik til land / randomized shop
+* Sicknesses specifikke til det land man starter i
+
+### Andet
+**Gennemgå kode**
+
+Koden bag vores GUI er blevet gennemgået fælles på skærmen i vores projektlokale. Vi har her prøvet at give alle en forståelse for, hvordan programmet virker, samt hvorfor vi har gjort som vi har gjort.
+Score system
+Vi besluttede ikke at implementere en score i spillet. Grunden til dette var at man kunne opnå samme effekt ved at vise en faktabaseret gameover skærm. 
+Det ville derfor være tidsbesparende og samtidig direkte informerende for spilleren, i forhold til en arbitrær score-værdi som ikke betyder særlig meget.
+
+**Death-screen**
+
+Vi havde muligheden for nogle forskellige dødsskærme.
+Vi havde en mulighed der hed at alle dødsskærmene var billeder som var tilpasset de forskellige lande med de forskellige dødsårsager. 
+Den anden mulighed vi havde der hed hed at alle dødsskærmene var tekst, hvor noget af teksten var ændret ud fra det land man spiller i, og ift hvad man døde af. 
+Vi valgte her at gå med den anden mulighed, hvor indholdet er beskrevet nedenfor:
+
+Dødsskærmen skal indeholde en række generiske brødtekst-elementer. Ala.
+* You died of …, the chance of dying to … is ...
+* You were born in ….
+* Your age was ...
+* Your starting economy class was … and your current class is …
+* Your final sum of money is ….
+* Your final stage was …
+* Your knowledge points were ….
+
+**Popups**
+
+Vi har valgt ikke at lave popups som vi ellers oprindeligt havde forestillet os. I stedet har vi valgt at bruge Overlay-baren til at visualisere de elementer (herunder Sickness) som skal bruges.
+
+**Vejledning med Rune**
+
+_Feedback på klassediagram_
+
+Laves normalt kun for domæne laget, og ikke præsentationslaget som sådan. Hold os til domæne laget med mindre man virkelig vil andet. Det skal vise noget som vi har lavet INDEN vi har udviklet programmet. Det er ikke meningen at vi skal DOKUMENTERE  det arbejde der er lavet som sådan. Præsentationslaget er ikke interessant på samme måde som domæne laget. Dette er fordi at domæne laget indeholder “forretningsdelen” altså det er her det hele sker. 
+
+
+### Næste møde
+09-12-2020 kl 09:00 (Discord)
+
+# 09-12-2020
+### Fremmøde
+Alle mødte ~09:15.
+### Sted
+Discord
+
+### Dagsorden
+* Gennemgå kode
+* Gennemgå feedback på spillet
+* Lave rapport
+* Arbejde videre på kode
+
+**Need to have:**
+* GUI
+  * Death-screen
+  * Billeder skal loades ud fra land
+
+### Andet
+Vi har arbejdet på en del issues, der blev lavet d. 08-12-2020, efter en person fra klassen T5 testede vores spil og kom med noget feedback.
+
+**TODO**
+
+* Child Mortality death-text
+* Playtesting
+* Billeder skal laves og loades rigtigt
+
+### Næste møde
+10-12-2020 kl 12:00 efter OOP-prøve (Discord)
+
+# 10-12-2020
+### Fremmøde
+Alle mødte på Discord kl. ~12.00
+
+### Sted
+Discord
+
+### Dagsorden
+* Child Mortality death-text
+* Playtesting
+* Billeder skal laves og loades rigtigt
+
+### Andet
+
+### Næste møde
+11-12-2020 kl. 9.00 på Discord
+
+# 11-12-2020
+### Fremmøde
+Alle mødte på Discord kl. ~09:00
+
+### Sted
+Discord
+
+### Dagsorden
+* Playtesting 
+* Billeder skal laves og loades rigtigt
+* Rapport afsnit der skal sendes til Rune
+
+### Andet
+Færdiggjorte arbejdsopgaver:
+
+* GUI
+  * De korrekte billeder bliver vist afhængig af hvad land spilleren vælger at starte i
+* AFLEVERET FUCKING KODEN
+
+### Næste møde
+14-12-2020 kl 9.00 på Discord
+
+# 14-12-2020
+### Fremmøde
+Alle mødte på Discord kl. ~09:00, undtagen Oskar som mødte ved direktørtid.
+
+### Sted
+Discord
+
+### Dagsorden
+* Rapportskrivning…
+  * ![REEEE](https://i.imgur.com/pLnnvo8.png)
+
+
+### Andet
+**Spørgsmål til rune**
+* Underskrift, hvordan gøres det
+* Hvor skal skrives at vi ikke har implementeret design beslutninger
+* Problemtræ, kan vi ændre det retroaktivt eller skal det blive som det er
+* Hvad skal der være i processevaluering, og i diskussionen?
+* Skal fxml filer repræsenteres i UML, og hvis ja, hvordan
+
+### Næste møde
+15-12-2020 kl 12.00 på Discord, folk skal spise frokost inden.
+
+
 
