@@ -1234,7 +1234,7 @@ Er den fundne løsning brugbar i anden sammenhæng. Hvad bidrager løsningen og 
 ### Næste møde
 16-12-2020 kl. 10.00 på Discord.
 
-# 17-12-2020
+# 16-12-2020
 ### Fremmøde
 Alle mødte på Discord kl. ~10:00.
 
