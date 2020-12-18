@@ -1135,8 +1135,6 @@ Discord
 
 ### Dagsorden
 * Rapportskrivning…
-  * ![REEEE](https://i.imgur.com/4qy7Grl.png)
-
 
 ### Andet
 **Spørgsmål til rune**
@@ -1149,5 +1147,154 @@ Discord
 ### Næste møde
 15-12-2020 kl 12.00 på Discord, folk skal spise frokost inden.
 
+# 15-12-2020
+### Fremmøde
+Alle mødte på Discord kl. ~12:00.
+
+### Sted
+Discord
+
+### Dagsorden
+* Rapportskrivning…
+
+### Andet
+Spørgsmål til rune
+* Underskrift, hvordan gøres det
+  * Det er fint at bruge Adobe Acrobat fx. Det er dumt at sende billeder af sin underskrift (Det kan misbruges).
+	
+* Hvor skal skrives at vi ikke har implementeret design beslutninger
+  * Tages i diskussionen, diskussionen er hvad vi har nået og hvad vi ikke har nået. Implementering skal kun indeholde hvad der er implementeret og ikke forklare hvorfor noget ikke er implementeret. 
+	
+* Problemtræ, kan vi ændre det retroaktivt eller skal det blive som det er
+  * Lad vær med at retrofitte
+  * Hellere evaluere og diskutere
+	
+* Hvad skal der være i processevaluering, og i diskussionen? 
+  * Diskussionen er hvad vi har nået og hvad vi ikke har nået
+  * Evalueringen er hvis noget fx er kørt af sporet. 
+  * Perspektiveringen er til ting der kunne have været med hvis vi havde mere tid. Ting som vi gerne ville have haft med.
+	
+* Skal fxml filer repræsenteres i UML, og hvis ja, hvordan
+  * Vis det som pakkerne
+  * Vær sikker på at ALLE ved hvorfor vi har valgt at lave controller laget!
+  * Forklar i rapporten hvorfor vi har en 3-lags model.
+	
+* Hvad er adresse til bilag E (Projekt log) når de også vil have et link?
+  * “Adresse på og et link til projektloggen i Github”
+  * Adresse => Lone er stupid as always. 
+  * Bare link til projektloggen
+	
+* Hvad meningen med rapportkontrolskemaet især med -, skal vi ikke have + i alt
+  * Anbefales at vi IKKE har nogle minusser.
+ 	
+* Metode eller metoder? Er objektorienterede metoder et samlet paradigme eller adskilte enheder? how do? what am i? who am i? where am i?
+  * Metode? I guess
+	
+* Kildehenvisninger -> fodnoter eller inline, hvordan ser det ud inline?
+  * Gør det der er mest læsbart.
+	
+* Nutid, datid? Hvad skal vi gøre for altid?
+  * Hovedtekst er normalt i datid, brug en fortællende fortidsform.
+  * Bare skriv i datid I guess.
+  * Lad vær med at skifte tid og vær konsekvente i afsnittene.
+  * Det er ikke en dansk eksamen.
+
+* Hvad tæller med til sidetallet, forside indholdsfortegnelse…
+  * Det er A4 sider.
+  * Lidt på gefühl.
+  * Bilag tæller ikke og må være uendeligt langt.
+
+### Onlineeksamen
+Der kommer noget med eksamen på mail eller lignende.
+Vi kommer ind som en gruppe online, hvor vi laver vores præsentation af produktet og projektet. Der er en der skal vise produktet med screenshare sikkert.
+Alle skal prøve at nå og sige noget. Ham der taler skal være synlig med facecam.
+Man SKAL have et webcam. Til den individuelle eksamen skal man starte med at vise studiekortet, hvor fokus er sådan så det kan læses. DETTE ER ET KRAV, for at undgå eksamenssnyd.
+Har man intet webcam = ingen eksamen.
+Foregår på Zoom.
+
+### Individuel eksamen
+Vi kan selv bestemme rækkefølgen for den individuelle eksamen, hvis vi sender ham en liste over rækkefølgen til eksamen. Ellers bliver den tilfældig. (frist inden første uge af januar)
+“Er der noget du synes er særlig vigtigt i projektet?”
+
+### Til sidst
+Alle kommer ind og får en fælles evaluering af rapporten og fremlæggelsen.
+Vil vi have vores karakter som gruppe eller individuel?
+Glædeligt semester.
+
+### Til rapport
+Implementeringsdelen skal være mere kodenært og inddrage eksempler fra programmets kildekode.
+Løsningsdesignfasen kan IKKE ændres da vi reelt set ikke har brugt den OOAD metode som vi skulle have anvendt.
+Processevalueringen (projektfaser) / diskussionen skal gerne indeholde hvorfor vi har brugt en lidt afvigende metode end direkte OOAD, (bl.a. at vi ikke har lavet en programspecifikation, verb/noun og CRC).
+Og så får vi 12 :-)
+
+Argumenter for beslutningen om at bruge andre navne end de geografiske steder, samt hvordan det er et læringsspil, angående brug af tekst efter spilleren dør, se referat fra d. 27 oktober.
+Er den fundne løsning brugbar i anden sammenhæng. Hvad bidrager løsningen og den opnåede viden til. Fremtidigt arbejde (næste skridt i projektet, hvis I havde mere tid). perspektivering
+
+
+### Næste møde
+16-12-2020 kl. 10.00 på Discord.
+
+# 17-12-2020
+### Fremmøde
+Alle mødte på Discord kl. ~10:00.
+
+### Sted
+Discord
+
+### Dagsorden
+* Rapportskrivning…
+
+### Til rapport
+Implementeringsdelen skal være mere kodenært og inddrage eksempler fra programmets kildekode.
+Løsningsdesignfasen kan IKKE ændres da vi reelt set ikke har brugt den OOAD metode som vi skulle have anvendt.
+Processevalueringen (projektfaser) / diskussionen skal gerne indeholde hvorfor vi har brugt en lidt afvigende metode end direkte OOAD, (bl.a. at vi ikke har lavet en programspecifikation, verb/noun og CRC).
+Og så får vi 12 >:-l
+
+Argumenter for beslutningen om at bruge andre navne end de geografiske steder, samt hvordan det er et læringsspil, angående brug af tekst efter spilleren dør, se referat fra d. 27 oktober.
+Er den fundne løsning brugbar i anden sammenhæng. Hvad bidrager løsningen og den opnåede viden til. Fremtidigt arbejde (næste skridt i projektet, hvis I havde mere tid). perspektivering
+
+
+### Næste møde
+17-12-2020 kl. 10.00 på Discord.
+
+# 17-12-2020
+### Fremmøde
+Alle mødte på Discord kl. ~10:00.
+
+### Sted
+Discord
+
+### Dagsorden
+* Aflevering af rapport (eller klargøring dertil)
+
+### Til rapport
+Implementeringsdelen skal være mere kodenært og inddrage eksempler fra programmets kildekode.
+Løsningsdesignfasen kan IKKE ændres da vi reelt set ikke har brugt den OOAD metode som vi skulle have anvendt.
+Processevalueringen (projektfaser) / diskussionen skal gerne indeholde hvorfor vi har brugt en lidt afvigende metode end direkte OOAD, (bl.a. at vi ikke har lavet en programspecifikation, verb/noun og CRC).
+Og så får vi 12 >:-V
+
+Argumenter for beslutningen om at bruge andre navne end de geografiske steder, samt hvordan det er et læringsspil, angående brug af tekst efter spilleren dør, se referat fra d. 27 oktober.
+Er den fundne løsning brugbar i anden sammenhæng. Hvad bidrager løsningen og den opnåede viden til. Fremtidigt arbejde (næste skridt i projektet, hvis I havde mere tid). perspektivering
+
+
+### Næste møde
+18-12-2020 kl. 10.00 på Discord.
+
+# 18-12-2020
+### Fremmøde
+Alle mødte på Discord kl. ~10:00. Undtagen Christian som kom kl ~11:30.
+
+### Sted
+Discord
+
+### Dagsorden
+* Korrekturlæse rapport
+* Aflevere det **lort**
+
+### Andet
+VI ER FÆRDIGE :d
+
+### Næste møde
+Ja, kommer til at ske når Corona er væk.
 
 
